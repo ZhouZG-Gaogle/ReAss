@@ -1,0 +1,11 @@
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+*.log
+.DS_Store
+
+# 个人简历等私密文档，不上传
+*.docx
+*.doc
+*.pdf

@@ -1,0 +1,263 @@
+{
+  "basics": {
+    "name": "张明远",
+    "headline": "后端工程师 · 7 年",
+    "phone": "138-0000-0000",
+    "email": "mingyuan.zhang@example.com",
+    "location": "上海",
+    "website": "",
+    "github": "github.com/example",
+    "summary": "6 年后端研发经验，主要做交易与支付方向的高并发服务。",
+    "yearsOfExperience": null
+  },
+  "work": [
+    {
+      "id": "w1",
+      "company": "星河科技",
+      "title": "高级后端工程师",
+      "department": "交易平台部",
+      "location": "上海",
+      "start": "2022-04",
+      "end": "至今",
+      "summary": "负责订单与支付核心链路的研发和稳定性治理。",
+      "tags": ["Go", "Kubernetes", "高并发", "分布式", "Kafka", "MySQL", "微服务"],
+      "bullets": [
+        {
+          "id": "w1.b1",
+          "text": "主导订单中心从单体到微服务的拆分，拆分为 12 个服务，发布频率从每两周一次提升到每天多次",
+          "tags": ["微服务", "架构设计"]
+        },
+        {
+          "id": "w1.b2",
+          "text": "设计并落地基于 Kafka 的订单事件总线，日均处理消息 3 亿条，峰值 QPS 8 万，消息投递延迟稳定在 50ms 以内",
+          "tags": ["Kafka", "高并发", "消息队列"]
+        },
+        {
+          "id": "w1.b3",
+          "text": "治理大促期间的数据库瓶颈：引入读写分离与分库分表，订单库慢查询下降 85%，CPU 峰值从 90% 降到 45%",
+          "tags": ["MySQL", "性能优化", "分库分表"]
+        },
+        {
+          "id": "w1.b4",
+          "text": "搭建全链路压测与容量评估体系，连续 3 年双十一零故障，核心链路可用性达到 99.99%",
+          "tags": ["稳定性", "全链路压测", "高可用"]
+        },
+        {
+          "id": "w1.b5",
+          "text": "制定团队的代码评审与发布规范，主导 40 余次技术方案评审，线上事故同比减少 60%",
+          "tags": ["代码评审", "团队协作"]
+        },
+        {
+          "id": "w1.b6",
+          "text": "参与支付网关的多活改造，支持双机房流量调度，单机房故障时 30 秒内完成切流",
+          "tags": ["支付", "多活", "容灾"]
+        }
+      ]
+    },
+    {
+      "id": "w2",
+      "company": "云帆互联",
+      "title": "后端工程师",
+      "department": "基础架构部",
+      "location": "杭州",
+      "start": "2020-07",
+      "end": "2022-03",
+      "summary": "负责容器平台与 CI/CD 流水线的研发。",
+      "tags": ["Go", "Docker", "Kubernetes", "CI/CD", "Prometheus", "Linux"],
+      "bullets": [
+        {
+          "id": "w2.b1",
+          "text": "开发基于 Kubernetes 的内部容器发布平台，服务 60 多个业务应用，部署耗时从 30 分钟缩短到 3 分钟",
+          "tags": ["Kubernetes", "容器化", "DevOps"]
+        },
+        {
+          "id": "w2.b2",
+          "text": "重构 CI/CD 流水线，引入缓存与并行构建，平均构建时间从 18 分钟降到 5 分钟",
+          "tags": ["CI/CD", "性能优化"]
+        },
+        {
+          "id": "w2.b3",
+          "text": "搭建 Prometheus + Grafana 监控告警体系，覆盖 200 多个实例，告警平均响应时间缩短到 5 分钟",
+          "tags": ["Prometheus", "监控告警", "可观测性"]
+        },
+        {
+          "id": "w2.b4",
+          "text": "编写 Go 语言的 SDK 与命令行工具，沉淀 15 个公共组件，减少业务方重复开发",
+          "tags": ["Go", "工程化"]
+        }
+      ]
+    },
+    {
+      "id": "w3",
+      "company": "极光数据",
+      "title": "软件开发工程师",
+      "department": "数据平台组",
+      "location": "上海",
+      "start": "2019-07",
+      "end": "2020-06",
+      "summary": "参与实时数据平台与报表服务的开发。",
+      "tags": ["Java", "Flink", "ClickHouse", "数据仓库", "SQL"],
+      "bullets": [
+        {
+          "id": "w3.b1",
+          "text": "开发基于 Flink 的实时订单统计任务，支撑 200 多个实时看板，数据延迟从小时级降到分钟级",
+          "tags": ["Flink", "实时计算", "数据分析"]
+        },
+        {
+          "id": "w3.b2",
+          "text": "将历史明细查询迁移到 ClickHouse，百亿级数据查询从 40 秒降到 2 秒",
+          "tags": ["ClickHouse", "性能优化"]
+        },
+        {
+          "id": "w3.b3",
+          "text": "维护数据仓库的 ETL 任务，修复数据质量问题 30 余项，报表口径一致性显著改善",
+          "tags": ["数据仓库", "ETL"]
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "p1",
+      "name": "分布式任务调度平台",
+      "role": "项目负责人",
+      "organization": "星河科技",
+      "start": "2023-02",
+      "end": "2023-11",
+      "link": "",
+      "summary": "面向全公司的统一任务调度平台，替代多套开源方案。",
+      "tags": ["Go", "分布式", "高可用", "Etcd", "MySQL"],
+      "bullets": [
+        {
+          "id": "p1.b1",
+          "text": "设计基于 Etcd 的分片调度架构，支持 10 万级任务实例，调度准确率达到 99.99%",
+          "tags": ["分布式", "架构设计"]
+        },
+        {
+          "id": "p1.b2",
+          "text": "实现任务失败自动重试与故障节点转移，任务平均恢复时间从 10 分钟降到 30 秒",
+          "tags": ["高可用", "故障排查"]
+        },
+        {
+          "id": "p1.b3",
+          "text": "提供可视化编排与权限控制，接入 25 个业务团队，替代原有的 3 套开源调度系统",
+          "tags": ["平台", "权限管理"]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "name": "智能客服知识库（LLM + RAG）",
+      "role": "核心开发",
+      "organization": "星河科技",
+      "start": "2024-03",
+      "end": "2024-09",
+      "link": "",
+      "summary": "基于大模型的客服知识库问答系统。",
+      "tags": ["Python", "LLM", "RAG", "向量检索", "Go"],
+      "bullets": [
+        {
+          "id": "p2.b1",
+          "text": "搭建基于向量检索的 RAG 知识库问答链路，接入 2 万篇产品文档，答案准确率从 62% 提升到 85%",
+          "tags": ["RAG", "向量检索", "大模型"]
+        },
+        {
+          "id": "p2.b2",
+          "text": "实现文档切分、混合检索与重排序策略，召回率提升 18 个百分点",
+          "tags": ["检索增强", "算法优化"]
+        },
+        {
+          "id": "p2.b3",
+          "text": "设计模型调用网关，统一管理多厂商大模型 API，支持限流、计费与故障切换，月调用量 300 万次",
+          "tags": ["网关", "LLM", "限流"]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "name": "企业内部监控告警平台",
+      "role": "独立开发",
+      "organization": "云帆互联",
+      "start": "2021-05",
+      "end": "2021-12",
+      "link": "",
+      "summary": "统一指标采集、告警与值班响应平台。",
+      "tags": ["Go", "Prometheus", "Grafana", "Alertmanager", "Docker"],
+      "bullets": [
+        {
+          "id": "p3.b1",
+          "text": "基于 Prometheus 生态搭建指标采集与告警平台，替代 4 套零散脚本，告警噪音下降 70%",
+          "tags": ["Prometheus", "监控告警"]
+        },
+        {
+          "id": "p3.b2",
+          "text": "实现告警聚合与值班轮转，误报率下降 50%，平均故障恢复时间缩短 35%",
+          "tags": ["可观测性", "稳定性"]
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": "e1",
+      "school": "华东理工大学",
+      "degree": "本科",
+      "major": "计算机科学与技术",
+      "start": "2015-09",
+      "end": "2019-06",
+      "gpa": "3.6 / 4.0",
+      "honors": "校优秀毕业生；ACM 程序设计竞赛省赛银奖"
+    }
+  ],
+  "skills": [
+    {
+      "id": "s1",
+      "category": "后端",
+      "items": ["Go", "Java", "Python", "Rust", "Node.js", "gRPC", "RESTful API"]
+    },
+    {
+      "id": "s2",
+      "category": "中间件",
+      "items": ["MySQL", "Redis", "Kafka", "Etcd", "ClickHouse", "Elasticsearch"]
+    },
+    {
+      "id": "s3",
+      "category": "云原生",
+      "items": ["Docker", "Kubernetes", "Helm", "Prometheus", "Grafana", "CI/CD", "Terraform"]
+    },
+    {
+      "id": "s4",
+      "category": "AI 应用",
+      "items": ["LLM 应用开发", "RAG", "向量数据库", "Prompt 工程", "LangChain"]
+    },
+    {
+      "id": "s5",
+      "category": "语言与协作",
+      "items": ["英语 CET-6（可读写技术文档）", "技术方案撰写", "跨团队协作"]
+    }
+  ],
+  "extras": [
+    {
+      "id": "x1",
+      "category": "证书",
+      "title": "CKA（Certified Kubernetes Administrator）",
+      "period": "2021",
+      "detail": ""
+    },
+    {
+      "id": "x2",
+      "category": "开源",
+      "title": "为 etcd 与 go-redis 提交过若干修复",
+      "period": "2022–2024",
+      "detail": "累计 6 个 PR 被合并"
+    },
+    {
+      "id": "x3",
+      "category": "奖项",
+      "title": "公司年度技术之星",
+      "period": "2023",
+      "detail": ""
+    }
+  ],
+  "isSample": true
+}
